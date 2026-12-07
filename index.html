@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jiarui Hua's research on learning-based UAV planning and selected autonomous flight projects at Beihang University.">
+  <title>Jiarui Hua · UAV research and projects</title>
+  <style>
+    :root { color-scheme: light; --ink: #172d2b; --muted: #455a56; --accent: #126459; --rule: #c2d0c8; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #fafaf6; color: var(--ink); font: 1rem/1.6 "Source Sans 3", system-ui, sans-serif; }
+    main, nav, footer { width: min(66rem, 90%); margin-inline: auto; }
+    nav, footer { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem 1.5rem; padding: 1.25rem 0; }
+    nav { border-bottom: 1px solid var(--rule); }
+    nav strong { margin-right: auto; }
+    a { color: var(--accent); text-decoration-thickness: .08em; text-underline-offset: .21em; }
+    a:hover { color: #073f37; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    header { padding: clamp(2.5rem, 6vw, 5rem) 0; }
+    h1, h2, h3 { font-family: "Source Serif 4", Georgia, serif; line-height: 1.15; font-weight: 500; text-wrap: balance; }
+    h1 { font-size: clamp(2.4rem, 6vw, 4.3rem); margin: 0 0 1.2rem; }
+    h1 span { display: inline-block; color: var(--muted); font-size: .55em; }
+    header p { font-size: 1.15rem; max-width: 64ch; }
+    section { border-top: 1px solid var(--rule); padding: 2rem 0; display: grid; grid-template-columns: 1fr 2.25fr; gap: 1.5rem; }
+    h2 { font-size: 2rem; margin: 0; }
+    h3 { font-size: 1.45rem; margin: .3rem 0 .75rem; }
+    p { margin: 0 0 .8rem; }
+    p:last-child { margin-bottom: 0; }
+    article + article { margin-top: 1.75rem; }
+    .detail { font-size: .88rem; color: var(--muted); }
+    footer { border-top: 1px solid var(--rule); }
+    @media (max-width: 42rem) {
+      section { grid-template-columns: 1fr; gap: 1rem; }
+      nav { gap: .5rem 1rem; }
+    }
+  </style>
+</head>
+<body>
+<nav aria-label="Main navigation">
+  <strong>Jiarui Hua</strong>
+  <a href="#research">Research</a>
+  <a href="#projects">Projects</a>
+  <a href="#notes">Notes</a>
+  <a href="https://github.com/VicHxuan">GitHub</a>
+</nav>
+<main>
+  <header>
+    <h1>Jiarui Hua <span lang="zh-CN">华佳瑞</span></h1>
+    <p>I'm Jiarui Hua, a master's student at the Institute of Unmanned Systems, Beihang University. I study how UAVs can plan local trajectories in unfamiliar environments using onboard sensing. My work spans reinforcement learning, trajectory planning, and real-world flight testing.</p>
+  </header>
+  <section id="research" aria-labelledby="research-title">
+    <h2 id="research-title">Research</h2>
+    <div>
+      <p class="detail">Beihang University · September 2025 – August 2026</p>
+      <article>
+        <h3>End-to-End Mapless UAV Target Tracking via Transformer-based Reinforcement Learning</h3>
+        <p>A moving target can change direction while obstacles block the direct path. I trained a policy in AirSim that uses a short history of LiDAR observations and flight states to track the target and avoid obstacles.</p>
+        <p class="detail">First author · Accepted at ICGNC 2026 · <a href="https://github.com/VicHxuan/uav-local-planning-rl-airsim">AirSim code</a></p>
+      </article>
+      <article>
+        <h3>LiDAR–inertial navigation for quadrotors</h3>
+        <p>I studied how a local planning policy trained in Isaac Lab behaves when its observations come from onboard LiDAR–inertial odometry. I evaluated the navigation system in real-world quadrotor flights.</p>
+      </article>
+    </div>
+  </section>
+  <section id="projects" aria-labelledby="projects-title">
+    <h2 id="projects-title">Engineering projects</h2>
+    <div>
+      <article id="warehouse-patrol">
+        <p class="detail">October 2025 – March 2026</p>
+        <h3>Indoor warehouse inspection</h3>
+        <p>I worked on planning and control for an inspection UAV that visits a sequence of waypoints. I connected state estimation and local trajectory generation to PX4, integrated the mission state machine, and tested the system on the aircraft.</p>
+      </article>
+      <article id="uav-swarm">
+        <p class="detail">September – December 2026</p>
+        <h3>UAV swarm project</h3>
+      </article>
+    </div>
+  </section>
+  <section id="notes" aria-labelledby="notes-title">
+    <h2 id="notes-title">Knowledge Tree</h2>
+    <div>
+      <p>My technical notes cover the mathematics behind planning and control, reinforcement learning, and the tools I use for simulation and flight experiments.</p>
+      <p><a href="https://vichxuan.github.io/knowledge-tree/">Read the notes</a> · <a href="https://github.com/VicHxuan/knowledge-tree">Browse their source</a></p>
+    </div>
+  </section>
+</main>
+<footer><a href="https://github.com/VicHxuan">GitHub profile</a></footer>
+</body>
+</html>
